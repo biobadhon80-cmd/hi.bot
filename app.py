@@ -1,15 +1,15 @@
 import os
 import threading
 from flask import Flask
-import bot 
+import bot
 
-app = Flask(__name__)
+app = Flask(name)
 
 @app.route('/')
 def health():
-    return "Bot is running!"
+return "Bot is running!"
 
-if __name__ == "__main__":
-    threading.Thread(target=bot.bot.infinity_polling, daemon=True).start()
-    port = int(os.environ.get("PORT", 8080))
-    app.run(host='0.0.0.0', port=port)
+if name == "main":
+threading.Thread(target=bot.bot.infinity_polling, daemon=True).start()
+port = int(os.environ.get("PORT", 10000))
+app.run(host='0.0.0.0', port=port)
