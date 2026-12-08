@@ -154,4 +154,3 @@ def show_price(call, panel_name, price_list, back_category):
 
 # বট চালু রাখার জন্য
 print("Bot is running...")
-bot.infinity_polling()
